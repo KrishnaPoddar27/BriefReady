@@ -18,6 +18,6 @@ def analyse_request(req: Request):
     return analyse(req.text)  # processed in memory; never stored or logged
 
 
-dist = Path(__file__).parent.parent / "frontend" / "dist"
+dist = Path(__file__).resolve().parent / "dist"
 if dist.exists():
     app.mount("/", StaticFiles(directory=dist, html=True))
