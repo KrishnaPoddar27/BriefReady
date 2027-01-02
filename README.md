@@ -44,6 +44,3 @@ Templates, PDF/document export, saved briefs with user-controlled deletion, team
 ## Disclosure
 Libraries: React, Vite, FastAPI, Pydantic, Uvicorn, pytest, Playwright. Code, tests and this README were drafted with AI assistance (Claude).
 Team members should record their own actual contributions.
-
-## User feedback (fill in after testing)
-Ask 3–5 people to: find the confirmed details, name the open decisions, edit and copy the brief. Record where they needed help.
